@@ -1,9 +1,3 @@
-This looks like a fantastic portfolio piece for a Data Analyst or BI Developer role! You've combined complex DAX, time intelligence, and advanced visuals like the decomposition tree and scatter plot play axis.
-
-Here is a clean, professional, and human-sounding README file you can copy and paste directly into your GitHub repository.
-
----
-
 # Lung Cancer Analytics & Trends Dashboard
 
 ## Overview
@@ -95,6 +89,3 @@ The second page dives deeper into the specific patient profiles and geographical
 * **Power BI Desktop:** Data modeling, DAX formulation, and visualization layout.
 * **Power Query:** ETL processes and data type formatting.
 
----
-
-Would you like me to walk you through the steps of uploading your Power BI file (or a PDF version of it) to your GitHub repository so recruiters can easily see it?
